@@ -1,0 +1,191 @@
+{
+  "displayName": "Qingle Liu",
+  "handle": "Aoraku",
+  "avatar": "assets/avatar.jpg",
+  "headline": "Department of Computer Science and Technology, Tsinghua University",
+  "affiliation": "Department of Computer Science and Technology, Tsinghua University",
+  "location": "Beijing, China",
+  "email": "lql24@mails.tsinghua.edu.cn",
+  "socials": [
+    {
+      "label": "Email",
+      "url": "mailto:lql24@mails.tsinghua.edu.cn",
+      "icon": "mail"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Aoraku",
+      "icon": "code"
+    },
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?view_op=list_works&hl=en&user=4MNeyAMAAAAJ",
+      "icon": "graduation-cap"
+    },
+    {
+      "label": "X",
+      "url": "https://x.com/Chizhi_official",
+      "icon": "messages-square"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/青乐-刘-24755b427/"
+    }
+  ],
+  "bioParagraphs": [
+    "I am Qingle Liu, a third-year undergraduate in [Computer Science at Tsinghua University](https://www.cs.tsinghua.edu.cn/), pursuing a double major in Computer Science and Economics & Finance. My GPA is **3.97/4.0**, ranked **1/33**. My research interests are Computer Vision, Generative Models, and Agents.",
+    "I conduct research in [Prof. Shi-Min Hu’s group](https://cg.cs.tsinghua.edu.cn/) at Tsinghua and intern at [MMLab, NTU](https://mmlab-ntu.github.io/) with [Prof. Xingang Pan](https://xingangpan.github.io/). I work on efficient video diffusion models with long-term memory, world models that unify understanding and generation, and agentic robotics."
+  ],
+  "education": {
+    "name": "Tsinghua University",
+    "url": "https://www.tsinghua.edu.cn/en/",
+    "mark": "THU",
+    "date": "2024–2028 (Expected)",
+    "degree": "B.Eng. in CS & B.A. in Economics and Finance (Double Major)",
+    "courses": [
+      {
+        "category": "Math & Science",
+        "items": [
+          "Calculus (A/A−)",
+          "Linear Algebra (A)",
+          "Advanced Linear Algebra (A+)",
+          "Probability & Mathematical Statistics (A−)",
+          "Discrete Mathematics (A−)",
+          "University Physics (A+/A)"
+        ]
+      },
+      {
+        "category": "Software",
+        "items": [
+          "Fundamentals of Programming (A)",
+          "Object-Oriented Programming (A)",
+          "Programming Training (A)",
+          "Data Structures (A−)",
+          "Computer Graphics (A)",
+          "Software Engineering (A+)"
+        ]
+      },
+      {
+        "category": "AI",
+        "items": [
+          "Intro to Artificial Intelligence (A)",
+          "Intro to Machine Learning (A)",
+          "Deep Learning & Financial Data Analysis (A+)"
+        ]
+      },
+      {
+        "category": "Hardware",
+        "items": [
+          "Digital Logic Circuits (A)",
+          "Digital Logic Lab (A+)",
+          "Intro to Computer Systems (A)"
+        ]
+      }
+    ],
+    "logo": "assets/logos/tsinghua.jpg",
+    "logoType": "tsinghua"
+  },
+  "researchExperience": [
+    {
+      "name": "Graphics & Geometric Computing Group, Tsinghua",
+      "url": "https://cg.cs.tsinghua.edu.cn/",
+      "mark": "THU",
+      "date": "Aug. 2025–Present",
+      "topics": "Agents · Video understanding",
+      "advisors": [
+        {
+          "name": "Shi-Min Hu",
+          "url": "https://cg.cs.tsinghua.edu.cn/shimin.htm"
+        },
+        {
+          "name": "Meng-Hao Guo",
+          "url": "https://menghaoguo.github.io/"
+        }
+      ],
+      "logo": "assets/logos/graphics-group.jpg",
+      "logoType": "graphics-group"
+    },
+    {
+      "name": "MMLab, Nanyang Technological University",
+      "url": "https://mmlab-ntu.github.io/",
+      "mark": "NTU",
+      "date": "Jun. 2026–Present",
+      "topics": "Efficient video generation · Unified models",
+      "advisors": [
+        {
+          "name": "Xingang Pan",
+          "url": "https://xingangpan.github.io/"
+        }
+      ],
+      "logo": "assets/logos/mmlab.png",
+      "logoType": "mmlab"
+    }
+  ],
+  "industryExperience": [
+    {
+      "name": "Einsia.AI",
+      "url": "https://einsia.ai/",
+      "mark": "E",
+      "date": "Mar. 2026–Present",
+      "topics": "Agents · World models · Embodied AI",
+      "logo": "assets/logos/einsia.png",
+      "logoType": "einsia"
+    }
+  ],
+  "honors": [
+    {
+      "title": "National Scholarship",
+      "date": "2025"
+    },
+    {
+      "title": "Merit Student, Tsinghua University",
+      "date": "2026"
+    },
+    {
+      "title": "Five-Star Zijing Volunteer, Tsinghua University",
+      "date": "2026"
+    },
+    {
+      "title": "Outstanding CYL Member, Tsinghua University",
+      "date": "2025"
+    },
+    {
+      "title": "AEON Scholarship",
+      "date": "2025"
+    },
+    {
+      "title": "CSP-J — Provincial First Prize",
+      "date": "2019"
+    }
+  ],
+  "services": [
+    {
+      "title": "Reviewer, ICLR",
+      "date": "2027"
+    },
+    {
+      "title": "Vice Chair, Student Association for Science & Technology, Dept. of CS",
+      "date": "2026–Present"
+    },
+    {
+      "title": "Team Leader, Peer Tutoring Workshop, Dept. of CS",
+      "date": "2026–Present"
+    },
+    {
+      "title": "Class President, Dept. of CS",
+      "date": "2025–2026"
+    },
+    {
+      "title": "Team Leader, “Smart Wuxi” Summer Social Practice Trip",
+      "date": "Summer 2025"
+    },
+    {
+      "title": "Staff Member, Organization & Volunteer Division, Dept. of CS",
+      "date": "2025–2026"
+    },
+    {
+      "title": "200+ hours of community volunteer service",
+      "date": "2024–2026"
+    }
+  ]
+}

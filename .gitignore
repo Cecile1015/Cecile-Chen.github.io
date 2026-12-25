@@ -1,0 +1,11 @@
+.DS_Store
+Thumbs.db
+*.log
+dist/
+_site/
+.cache/
+output/
+tmp/
+__pycache__/
+%SystemDrive%/
+._*

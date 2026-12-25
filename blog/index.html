@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ja" data-blog-theme="dark">
+  <head>
+    <base href="/" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Aoraku's Blog: Cyber Metro"
+    />
+    <title>Blog | Aoraku</title>
+    <link rel="preload" href="assets/metro/skyline.svg?v=20261028-skyline2" as="image" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700;800&family=Noto+Serif+JP:wght@400;500;600;700&family=Noto+Serif+SC:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/vendor/highlight/github-dark.min.css?v=20260702j" />
+    <link rel="stylesheet" href="assets/blog.css?v=20261027-metro5" />
+    <link rel="stylesheet" href="assets/metro.css?v=20261102-corners" />
+    <script>try { document.documentElement.dataset.blogTheme = localStorage.getItem("aoraku-blog-theme") || "dark"; } catch {}</script>
+    <script defer src="assets/metro.js?v=20261028-skyline2"></script>
+    <script>
+      window.MathJax = {
+        tex: {
+          inlineMath: [["$", "$"], ["\\(", "\\)"]],
+          displayMath: [["$$", "$$"], ["\\[", "\\]"]],
+          macros: {
+            argmin: "\\operatorname*{arg\\,min}",
+            argmax: "\\operatorname*{arg\\,max}"
+          }
+        },
+        svg: { fontCache: "global" }
+      };
+    </script>
+    <script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/dompurify@3.1.6/dist/purify.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/mammoth@1.8.0/mammoth.browser.min.js"></script>
+    <script defer src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script defer src="assets/vendor/highlight/highlight.min.js?v=20260702j"></script>
+    <script defer src="assets/vendor/highlight/cpp.min.js?v=20260702j"></script>
+    <script defer src="assets/vendor/highlight/python.min.js?v=20260702j"></script>
+    <script defer src="assets/vendor/highlight/x86asm.min.js?v=20260702j"></script>
+    <script defer src="assets/vendor/highlight/verilog.min.js?v=20260702j"></script>
+    <script defer src="assets/station-platform.js?v=20261028-skyline2"></script>
+    <script defer src="assets/blog.js?v=20261028-skyline2"></script>
+
+</head>
+<body>
+<div id="metro-intro" class="metro-intro" hidden role="button" tabindex="0" aria-label="Skip introduction">
+  <div id="intro-skyline" aria-hidden="true"><img src="assets/metro/skyline.svg?v=20261028-skyline2" alt="" width="1600" height="500" /></div>
+  <div class="intro-light light-one"></div><div class="intro-light light-two"></div>
+  <div class="intro-heading"><h1 aria-label="Aoraku's Blog: Cyber Metro"><span id="intro-type" aria-hidden="true"></span><span class="typing-cursor" aria-hidden="true"></span></h1><p class="intro-subtitle" aria-label="Da sein."><span id="intro-subtitle" aria-hidden="true"></span></p></div>
+  <svg id="intro-train" viewBox="0 0 800 120" aria-hidden="true"><path d="M12 105V22Q12 18 18 18H373C408 18 435 22 470 28L502 33C522 31 546 32 558 37C582 47 601 56 626 61C662 67 710 70 764 75C783 77 795 88 795 95C793 103 781 106 760 107L707 108L696 114H22Q12 114 12 105Z"/><path d="M68 113a12 8 0 0 0 24 0M173 113a12 8 0 0 0 24 0M617 111a12 8 0 0 0 24 0M686 111a12 8 0 0 0 24 0"/></svg>
+  <div class="intro-rail"></div><span class="intro-skip">Click anywhere / Esc</span>
+</div>
+<a class="skip-link" href="blog/#main-content">Skip to content</a>
+<header class="metro-toolbar">
+  <a class="main-return" href="main"><span aria-hidden="true">↖</span> Main</a>
+  <div class="metro-actions">
+    <button id="layout-toggle" type="button" aria-pressed="false"><svg class="layout-icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5h2m3 0h9M3 10h2m3 0h9M3 15h2m3 0h9" fill="none" stroke="currentColor" stroke-width="1.5"/></svg> <span id="layout-label">列表模式</span></button>
+    <details id="selected-menu"><summary>精選 <span aria-hidden="true">⌄</span></summary><div id="selected-articles"></div></details>
+    <button id="blog-theme" type="button" aria-label="切换浅色模式"><span aria-hidden="true">☼</span></button>
+  </div>
+</header>
+<main id="main-content">
+  <section id="view-metro" class="view metro-home" aria-labelledby="metro-title" hidden>
+    <div class="metro-heading"><div><p class="metro-kicker">AORAKU’S BLOG</p><h1 id="metro-title">Cyber Metro<span>.</span></h1></div></div>
+    <div class="metro-stage">
+    <div id="metro-map" class="metro-map" aria-label="Blog railway map"></div>
+    <div class="metro-legend"><span><b class="line-symbol ak">AK</b> 環状線 <small>Kanjō Line</small></span><span><b class="line-symbol g">G</b> 学園都市線 <small>Gakuen-toshi Line</small></span></div>
+    </div>
+  </section>
+  <section id="view-blog" class="view archive-view" aria-labelledby="blog-title" hidden>
+    <div class="content-band">
+      <div class="station-header"><a href="blog" class="map-return">← 路線図</a><div class="station-title-row"><span id="station-badge" class="line-symbol ak">AK</span><h1 id="blog-title">精選</h1></div></div>
+      <div class="blog-shell"><aside class="blog-sidebar" aria-label="Blog categories"><div id="blog-categories" class="category-list"></div></aside><div class="blog-main"><div id="blog-list" class="blog-list"></div></div></div>
+      <nav id="station-platform" class="station-platform" aria-label="駅のご案内" hidden></nav>
+    </div>
+  </section>
+      <section id="view-doc" class="view document-view" aria-labelledby="doc-title" hidden>
+        <div class="doc-band">
+          <article id="doc-reader" class="doc-reader">
+            <header class="doc-header">
+              <button id="doc-back" class="text-button doc-back" type="button">
+                <span aria-hidden="true">←</span>
+                <span id="doc-back-label">路線図</span>
+              </button>
+              <div id="doc-meta" class="doc-meta"></div>
+            </header>
+            <div class="doc-layout">
+              <div id="doc-content" class="reader-content doc-content"></div>
+              <nav id="doc-toc" class="reader-toc doc-toc" aria-label="Document table of contents"></nav>
+            </div>
+          </article>
+        </div>
+      </section>
+</main><footer class="site-footer"><span>© <span id="year"></span> Aoraku</span><a href="mailto:lql24@mails.tsinghua.edu.cn">lql24@mails.tsinghua.edu.cn</a></footer></body></html>
