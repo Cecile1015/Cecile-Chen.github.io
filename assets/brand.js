@@ -1,6 +1,6 @@
 (() => {
   const variants = [
-    {id:'seal', name:'Seal'},
+    {id:'seal', name:'怡霏 Seal', asset:'seal-yifei'},
     {id:'music', name:'Music'},
     {id:'code', name:'Code'},
     {id:'phantom', name:'Phantom'},
@@ -9,7 +9,7 @@
     {id:'shinobi', name:'Shinobi', extension:'png'}
   ];
   const key = 'aoraku-brand-style';
-  const source = variant => `assets/brand/${variant.id}.${variant.extension || 'svg'}?v=20261026-brush-selected`;
+  const source = variant => `assets/brand/${variant.asset || variant.id}.${variant.extension || 'svg'}?v=20261026-brush-selected`;
   let index = 0;
   try { const stored=localStorage.getItem(key); const saved=variants.findIndex(v=>v.id===stored); if(saved>=0)index=saved; } catch {}
   function render(announce=false) {
