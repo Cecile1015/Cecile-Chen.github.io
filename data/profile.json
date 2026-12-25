@@ -1,9 +1,9 @@
 {
-  "displayName": "Qingle Liu",
-  "handle": "Aoraku",
-  "avatar": "assets/avatar.jpg",
-  "headline": "Department of Computer Science and Technology, Tsinghua University",
-  "affiliation": "Department of Computer Science and Technology, Tsinghua University",
+  "displayName": "Yifei Chen",
+  "handle": "Cécile",
+  "avatar": "assets/cecile-chen-avatar.jpg",
+  "headline": "Language Science and Analytics, The Hong Kong Polytechnic University",
+  "affiliation": "Department of Language Sciences and Technology, The Hong Kong Polytechnic University",
   "location": "Beijing, China",
   "email": "lql24@mails.tsinghua.edu.cn",
   "socials": [
@@ -33,8 +33,8 @@
     }
   ],
   "bioParagraphs": [
-    "I am Qingle Liu, a third-year undergraduate in [Computer Science at Tsinghua University](https://www.cs.tsinghua.edu.cn/), pursuing a double major in Computer Science and Economics & Finance. My GPA is **3.97/4.0**, ranked **1/33**. My research interests are Computer Vision, Generative Models, and Agents.",
-    "I conduct research in [Prof. Shi-Min Hu’s group](https://cg.cs.tsinghua.edu.cn/) at Tsinghua and intern at [MMLab, NTU](https://mmlab-ntu.github.io/) with [Prof. Xingang Pan](https://xingangpan.github.io/). I work on efficient video diffusion models with long-term memory, world models that unify understanding and generation, and agentic robotics."
+    "I am Yifei Chen, a third-year undergraduate in Department of Language Sciences and Technology at The Hong Kong Polytechnic University, pursuing a major in Language Science and Analytics and a minor in Research and Innovation. My GPA is **3.95/4.3**, ranked **1/110**. My research interests are Speech Production and Perception, Phonetics, and Speech Technology.",
+    "I conduct research in [Prof. Wong Minney’s speech science group](https://www.polyu.edu.hk/lst/people/academic-staff/wong-min-ney/) at the Hong Kong Polytechnic University, [Prof. Eric Pelzl](https://www.polyu.edu.hk/lst/people/academic-staff/eric-pelzl/) and [Prof. Yaoyao](https://www.polyu.edu.hk/lst/people/academic-staff/yao-yao/)'s joint laboratory phonology group, intern at [Voice and Resonance Lab, U of T](https://slp.utoronto.ca/research-labs) with [Prof. Tim Bressmann](https://discover.research.utoronto.ca/11306-tim-bressmann/about). I work on automated assessment in speech sound disorder (speech motor control disorder - Childhood apraxia of speech, cleft palate), EEG in bilingual speakers produced tone perception, psycholinguistic experiments in phonetic priming."
   ],
   "education": {
     "name": "Tsinghua University",

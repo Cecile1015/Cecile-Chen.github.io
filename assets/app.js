@@ -19,7 +19,7 @@
       if (a.dataset.nav === (research ? 'research' : 'main')) a.setAttribute('aria-current','page');
       else a.removeAttribute('aria-current');
     });
-    document.title = research ? 'Research | Qingle Liu' : 'Qingle Liu | Aoraku';
+    document.title = research ? 'Research | Qingle Liu' : 'Yifei Chen | Cécile';
     window.scrollTo({ top: 0, behavior: 'instant' });
   }
   function institutionLogo(item) {
