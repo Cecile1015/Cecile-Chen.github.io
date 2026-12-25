@@ -76,8 +76,24 @@
       }));
       $('#profile-bio').innerHTML=profile.bioParagraphs.map(p=>`<p>${inline(p)}</p>`).join('');
       $('#social-links').innerHTML=profile.socials.filter(x=>x.url).map(link).join('');
-      const edu=profile.education;
-      $('#education').innerHTML=`<article class="experience-row">${institutionLogo(edu)}<div><div class="experience-topline"><h3>${link(edu)}</h3><span class="experience-date">${esc(edu.date)}</span></div><p>${esc(edu.degree)}</p><details class="coursework"><summary>Core coursework & grades</summary><dl>${edu.courses.map(c=>`<dt>${esc(c.category)}</dt><dd><ul>${c.items.map(item=>`<li>${esc(item)}</li>`).join('')}</ul></dd>`).join('')}</dl></details></div></article>`;
+      const edu = profile.education;
+      const standing = [edu.gpa && `GPA ${edu.gpa}`, edu.rank && `Rank ${edu.rank}`].filter(Boolean).join(' · ');
+      const coursework = edu.mentorship
+        ? [...edu.courses, { category: 'Research Mentorship', items: [edu.mentorship.format, ...edu.mentorship.topics] }]
+        : edu.courses;
+      const courseworkTitle = edu.mentorship ? 'Coursework, grades & research mentorship' : 'Core coursework & grades';
+      $('#education').innerHTML = `<article class="experience-row">
+        ${institutionLogo(edu)}
+        <div>
+          <div class="experience-topline"><h3>${link(edu)}</h3><span class="experience-date">${esc(edu.date)}</span></div>
+          <p>${esc(edu.degree)}</p>
+          ${standing ? `<p>${esc(standing)}</p>` : ''}
+          <details class="coursework">
+            <summary>${esc(courseworkTitle)}</summary>
+            <dl>${coursework.map(group => `<dt>${esc(group.category)}</dt><dd><ul>${group.items.map(item => `<li>${esc(item)}</li>`).join('')}</ul></dd>`).join('')}</dl>
+          </details>
+        </div>
+      </article>`;
       $('#research-experience').innerHTML=profile.researchExperience.map(experience).join('');
       $('#industry-experience').innerHTML=profile.industryExperience.map(experience).join('');
       $('#selected-papers').innerHTML=papers.papers.filter(p=>p.selected).map(p=>publication(p,true)).join('');

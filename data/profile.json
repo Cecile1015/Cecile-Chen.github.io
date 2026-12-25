@@ -37,53 +37,52 @@
     "I conduct research in [Prof. Wong Minney’s speech science group](https://www.polyu.edu.hk/lst/people/academic-staff/wong-min-ney/) at the Hong Kong Polytechnic University, [Prof. Eric Pelzl](https://www.polyu.edu.hk/lst/people/academic-staff/eric-pelzl/) and [Prof. Yaoyao](https://www.polyu.edu.hk/lst/people/academic-staff/yao-yao/)'s joint laboratory phonology group, intern at [Voice and Resonance Lab, U of T](https://slp.utoronto.ca/research-labs) with [Prof. Tim Bressmann](https://discover.research.utoronto.ca/11306-tim-bressmann/about). I work on automated assessment in speech sound disorder (speech motor control disorder - childhood apraxia of speech, cleft palate), EEG in bilingual speakers produced tone perception, psycholinguistic experiments in phonetic priming."
   ],
   "education": {
-    "name": "Tsinghua University",
-    "url": "https://www.tsinghua.edu.cn/en/",
-    "mark": "THU",
+    "name": "The Hong Kong Polytechnic University",
+    "url": "https://www.polyu.edu.hk/",
+    "mark": "PolyU",
     "date": "2024–2028 (Expected)",
-    "degree": "B.Eng. in CS & B.A. in Economics and Finance (Double Major)",
+    "degree": "Major in Language Science and Analytics · Minor in Research and Innovation",
+    "gpa": "3.95/4.3",
+    "rank": "1/110",
     "courses": [
       {
-        "category": "Math & Science",
+        "category": "Linguistics",
         "items": [
-          "Calculus (A/A−)",
-          "Linear Algebra (A)",
-          "Advanced Linear Algebra (A+)",
-          "Probability & Mathematical Statistics (A−)",
-          "Discrete Mathematics (A−)",
-          "University Physics (A+/A)"
+          "Phonetics and Phonology (A+)",
+          "Syntax (A+)",
+          "Sociolinguistics (A+)",
+          "Pragmatics (A+)",
+          "Corpus Linguistics (A+)"
         ]
       },
       {
-        "category": "Software",
+        "category": "Psycholinguistics & Cognitive Neuroscience",
         "items": [
-          "Fundamentals of Programming (A)",
-          "Object-Oriented Programming (A)",
-          "Programming Training (A)",
-          "Data Structures (A−)",
-          "Computer Graphics (A)",
-          "Software Engineering (A+)"
+          "Psycholinguistics (A+)",
+          "Language Acquisition (A+)",
+          "Language, Cognition and Brain (A+)",
+          "Reading Development and Reading Disorder (A+)"
         ]
       },
       {
-        "category": "AI",
+        "category": "Computational Linguistics & Data Science",
         "items": [
-          "Intro to Artificial Intelligence (A)",
-          "Intro to Machine Learning (A)",
-          "Deep Learning & Financial Data Analysis (A+)"
-        ]
-      },
-      {
-        "category": "Hardware",
-        "items": [
-          "Digital Logic Circuits (A)",
-          "Digital Logic Lab (A+)",
-          "Intro to Computer Systems (A)"
+          "Programming and Data Analysis (A+)",
+          "Computational Linguistics and Artificial Intelligence (A+)",
+          "Intro to AI and Data Analytics (A)"
         ]
       }
     ],
-    "logo": "assets/logos/tsinghua.jpg",
-    "logoType": "tsinghua"
+    "mentorship": {
+      "format": "One-to-one mentorship",
+      "topics": [
+        "Anatomy and Physiology",
+        "Speech Signal Processing",
+        "Speech Disorders (e.g., CAS, aphasia)"
+      ]
+    },
+    "logo": "assets/logos/polyu.png",
+    "logoType": "polyu"
   },
   "researchExperience": [
     {
