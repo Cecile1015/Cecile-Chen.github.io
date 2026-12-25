@@ -23,13 +23,28 @@
     window.scrollTo({ top: 0, behavior: 'instant' });
   }
   function institutionLogo(item) {
+    if (!item.logo) {
+      return `<span class="institution-mark" aria-hidden="true">${esc(item.mark)}</span>`;
+    }
     return `<span class="institution-logo" data-logo="${esc(item.logoType)}"><img src="${esc(item.logo)}" alt="${esc(item.name)} logo" loading="lazy"></span>`;
   }
   function records(items) {
     return items.map(item=>`<article class="record-row"><p>${esc(item.title)}</p><span>${esc(item.date)}</span></article>`).join('');
   }
   function experience(item) {
-    return `<article class="experience-row">${institutionLogo(item)}<div><div class="experience-topline"><h3>${link(item)}</h3><span class="experience-date">${esc(item.date)}</span></div><p>${esc(item.topics)}</p>${item.advisors ? `<p>Advisor${item.advisors.length > 1 ? 's' : ''}: ${item.advisors.map(link).join(', ')}</p>` : ''}</div></article>`;
+    const topics = Array.isArray(item.topics) ? item.topics : [item.topics];
+    const advisorLabel = item.advisors?.length > 1 ? 'Advisors' : 'Advisor';
+    return `<article class="experience-row">
+      ${institutionLogo(item)}
+      <div>
+        <div class="experience-topline">
+          <h3>${link(item)}</h3>
+          ${item.date ? `<span class="experience-date">${esc(item.date)}</span>` : ''}
+        </div>
+        ${topics.map(topic => `<p>${esc(topic)}</p>`).join('')}
+        ${item.advisors?.length ? `<p>${advisorLabel}: ${item.advisors.map(link).join(', ')}</p>` : ''}
+      </div>
+    </article>`;
   }
   function author(name) {
     const match = name.match(/^(.*?)([*†‡]+)?$/);

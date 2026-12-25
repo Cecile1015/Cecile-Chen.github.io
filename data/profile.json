@@ -86,38 +86,55 @@
   },
   "researchExperience": [
     {
-      "name": "Graphics & Geometric Computing Group, Tsinghua",
-      "url": "https://cg.cs.tsinghua.edu.cn/",
-      "mark": "THU",
-      "date": "Aug. 2025–Present",
-      "topics": "Agents · Video understanding",
+      "name": "Voice and Resonance Lab, University of Toronto",
+      "url": "https://slp.utoronto.ca/research-labs",
+      "mark": "U of T",
+      "topics": [
+        "Device design and testing for robust oral–nasal balance assessment",
+        "Speech adaptation to rapid palatal expanders"
+      ],
       "advisors": [
         {
-          "name": "Shi-Min Hu",
-          "url": "https://cg.cs.tsinghua.edu.cn/shimin.htm"
-        },
-        {
-          "name": "Meng-Hao Guo",
-          "url": "https://menghaoguo.github.io/"
+          "name": "Tim Bressmann",
+          "url": "https://discover.research.utoronto.ca/11306-tim-bressmann/about"
         }
-      ],
-      "logo": "assets/logos/graphics-group.jpg",
-      "logoType": "graphics-group"
+      ]
     },
     {
-      "name": "MMLab, Nanyang Technological University",
-      "url": "https://mmlab-ntu.github.io/",
-      "mark": "NTU",
-      "date": "Jun. 2026–Present",
-      "topics": "Efficient video generation · Unified models",
+      "name": "Experimental Phonology Lab, PolyU",
+      "url": "https://www.polyu.edu.hk/lst/",
+      "logo": "assets/logos/polyu.png",
+      "logoType": "polyu",
+      "topics": [
+        "Neurocognitive processing of Mandarin tonal accent adaptation in Cantonese listeners",
+        "Lexical tone priming in tip-of-the-tongue states"
+      ],
       "advisors": [
         {
-          "name": "Xingang Pan",
-          "url": "https://xingangpan.github.io/"
+          "name": "Eric Pelzl",
+          "url": "https://www.polyu.edu.hk/lst/people/academic-staff/eric-pelzl/"
+        },
+        {
+          "name": "Yao Yao",
+          "url": "https://www.polyu.edu.hk/lst/people/academic-staff/yao-yao/"
         }
+      ]
+    },
+    {
+      "name": "Speech Science Group, PolyU",
+      "url": "https://www.polyu.edu.hk/lst/people/academic-staff/wong-min-ney/",
+      "logo": "assets/logos/polyu.png",
+      "logoType": "polyu",
+      "topics": [
+        "Lexical prosody perception and production in bilingual children with CAS",
+        "Fine-grained automated time alignment for clinical speech"
       ],
-      "logo": "assets/logos/mmlab.png",
-      "logoType": "mmlab"
+      "advisors": [
+        {
+          "name": "Minney Wong",
+          "url": "https://www.polyu.edu.hk/lst/people/academic-staff/wong-min-ney/"
+        }
+      ]
     }
   ],
   "industryExperience": [
