@@ -88,7 +88,6 @@
     {
       "name": "Voice and Resonance Lab, University of Toronto",
       "url": "https://slp.utoronto.ca/research-labs",
-      "mark": "U of T",
       "topics": [
         "Device design and testing for robust oral–nasal balance assessment",
         "Speech adaptation to rapid palatal expanders"
@@ -98,13 +97,16 @@
           "name": "Tim Bressmann",
           "url": "https://discover.research.utoronto.ca/11306-tim-bressmann/about"
         }
-      ]
+      ],
+      "date": "May 2026–Present",
+      "logo": "assets/logos/university-of-toronto.png",
+      "logoType": "toronto"
     },
     {
       "name": "Experimental Phonology Lab, PolyU",
       "url": "https://www.polyu.edu.hk/lst/",
-      "logo": "assets/logos/polyu.png",
-      "logoType": "polyu",
+      "logo": "assets/logos/experimental-phonology-lab.svg",
+      "logoType": "experimental-phonology",
       "topics": [
         "Neurocognitive processing of Mandarin tonal accent adaptation in Cantonese listeners",
         "Lexical tone priming in tip-of-the-tongue states"
@@ -118,7 +120,8 @@
           "name": "Yao Yao",
           "url": "https://www.polyu.edu.hk/lst/people/academic-staff/yao-yao/"
         }
-      ]
+      ],
+      "date": "September 2025–Present"
     },
     {
       "name": "Speech Science Group, PolyU",
@@ -134,7 +137,8 @@
           "name": "Minney Wong",
           "url": "https://www.polyu.edu.hk/lst/people/academic-staff/wong-min-ney/"
         }
-      ]
+      ],
+      "date": "March 2025–Present"
     }
   ],
   "industryExperience": [
