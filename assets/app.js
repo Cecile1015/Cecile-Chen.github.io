@@ -29,7 +29,13 @@
     return `<span class="institution-logo" data-logo="${esc(item.logoType)}"><img src="${esc(item.logo)}" alt="${esc(item.name)} logo" loading="lazy"></span>`;
   }
   function records(items) {
-    return items.map(item=>`<article class="record-row"><p>${esc(item.title)}</p><span>${esc(item.date)}</span></article>`).join('');
+    return items.map(item => `<article class="record-row">
+      <div>
+        <p>${esc(item.title)}</p>
+        ${item.description ? `<p class="record-description">${esc(item.description)}</p>` : ''}
+      </div>
+      ${item.date ? `<span>${esc(item.date)}</span>` : ''}
+    </article>`).join('');
   }
   function experience(item) {
     const topics = Array.isArray(item.topics) ? item.topics : [item.topics];
