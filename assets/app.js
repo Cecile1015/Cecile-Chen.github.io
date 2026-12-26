@@ -31,7 +31,7 @@
   function records(items) {
     return items.map(item => `<article class="record-row">
       <div>
-        <p>${esc(item.title)}</p>
+        <p>${inline(item.title)}</p>
         ${item.description ? `<p class="record-description">${esc(item.description)}</p>` : ''}
       </div>
       ${item.date ? `<span>${esc(item.date)}</span>` : ''}
