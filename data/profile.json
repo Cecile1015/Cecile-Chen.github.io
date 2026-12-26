@@ -154,23 +154,29 @@
   ],
   "honors": [
     {
-      "title": "HKSAR Government Scholarship, HK Government",
-      "description": "The highest award for undergraduates in universities in Hong Kong (20 out of 4000 undergraduates)"
+      "title": "HKSAR Government Scholarship",
+      "description": "The highest award for undergraduates in universities in Hong Kong (20 out of 4000 undergraduates)",
+      "date": "2026 & 2027"
     },
     {
-      "title": "HKSAR Reach Out Award, HK Government"
+      "title": "HKSAR Reach Out Award",
+      "date": "2026"
     },
     {
-      "title": "Mitacs Research Scholarship, Globalink & Canada government"
+      "title": "Mitacs Research Scholarship, Canada",
+      "date": "2026"
     },
     {
-      "title": "Department of Language Science and Technology Scholarship, HK PolyU"
+      "title": "Dept. of Language Science and Technology Scholarship, HK PolyU",
+      "date": "2026"
     },
     {
-      "title": "Student Support Scholarship, HK PolyU"
+      "title": "Student Support Scholarship, HK PolyU",
+      "date": "2025"
     },
     {
-      "title": "HK PolyU Translation Competition - Top 3 (**2nd place**)"
+      "title": "HK PolyU Translation Competition - Top 3 (**2nd place**)",
+      "date": "2026"
     }
   ],
   "services": [
