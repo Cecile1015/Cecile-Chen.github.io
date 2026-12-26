@@ -181,32 +181,25 @@
   ],
   "services": [
     {
-      "title": "Reviewer, ICLR",
-      "date": "2027"
+      "title": "Student Representative, Student Development and Affairs Committee",
+      "description": "Highest executive committee of the students' union",
+      "date": "2025–Present"
     },
     {
-      "title": "Vice Chair, Student Association for Science & Technology, Dept. of CS",
+      "title": "Student Representative, Board of the Faculty of Humanities",
+      "date": "2025–Present"
+    },
+    {
+      "title": "Student Representative, Faculty Learning & Teaching Committee",
+      "date": "2025–Present"
+    },
+    {
+      "title": "Team Leader, **Hans Andersen Club「安徒生會」**",
       "date": "2026–Present"
     },
     {
-      "title": "Team Leader, Peer Tutoring Workshop, Dept. of CS",
-      "date": "2026–Present"
-    },
-    {
-      "title": "Class President, Dept. of CS",
+      "title": "**Organizer, Culture Promotion and Event Office (CPEO)**",
       "date": "2025–2026"
-    },
-    {
-      "title": "Team Leader, “Smart Wuxi” Summer Social Practice Trip",
-      "date": "Summer 2025"
-    },
-    {
-      "title": "Staff Member, Organization & Volunteer Division, Dept. of CS",
-      "date": "2025–2026"
-    },
-    {
-      "title": "200+ hours of community volunteer service",
-      "date": "2024–2026"
     }
   ]
 }
